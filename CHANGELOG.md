@@ -44,6 +44,7 @@ Includes changes from v1.3.4
 
 - [dashboard] Add unknown status when device messages aren't properly consumed
 - [astarte_pairing] Report a device certificate as revoked once a newer one has been issued
+- [astarte_vmq_plugin] Reject devices connecting with a certificate superseded by a newer one
 - [fdo] Accept single entry x5chain certificates on voucher upload
 - [fdo] Invalid vouchers are no longer stored on the database
 - [fdo] Ensure users cannot delete ownership vouchers belonging to other realms
