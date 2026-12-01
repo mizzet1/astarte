@@ -40,6 +40,11 @@ jobs:
             dockerfile: ./Dockerfile
             service: astarte_trigger_engine
             tag: astarte/astarte_trigger_engine:snapshot
+          - name: vernemq
+            context: ./
+            dockerfile: apps/astarte_vmq_plugin/Dockerfile
+            service: astarte_vmq_plugin
+            tag: astarte/vernemq:snapshot
           - name: astarte-dashboard
             context: ./astarte-dashboard/
             dockerfile: astarte-dashboard/Dockerfile
